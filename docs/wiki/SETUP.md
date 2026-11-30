@@ -33,5 +33,8 @@ src/Filee.Cli/bin/Debug/net10.0/filee-cli.exe convert notes.md --to docx -o out 
 - Without `-Only`, `fetch-engines.ps1` also downloads LibreOffice and Java (~420 MB). Only DOC, XLS and PPT need them.
 - Fetch all five engines above. Most tests skip when their engine is missing, but ZIP → ISO failed with only
   rhwp and Pandoc (`No engine can do this conversion`).
+- An older FFmpeg on `PATH` fails media tests. Add `ffmpeg` to the `-Only` list to get Filee's copy (~100 MB).
+- The App tests took almost 2 hours, the Engines tests 20 minutes, the rest under 2. Run one project or use `--filter`
+  while working. Keep the PC from sleeping during a full run.
 - Use a throwaway `FILEE_DATA_DIR` whenever an installed Filee may be running; see
   [CONTRIBUTING.md](../../CONTRIBUTING.md#setup).

@@ -17,3 +17,9 @@ Append only, newest last. Format and types are in [README.md](README.md#keeping-
 
 - Added `docs/wiki/` and a root `CLAUDE.md` that tells agents to keep it current.
 - Decisions D-001 to D-004: see [DECISIONS.md](DECISIONS.md).
+
+## [2026-11-30] setup | Test baseline recorded, desktop app started
+
+- Full test run: 9973 passed, 8 failed, 165 skipped. Filee's FFmpeg 9.1 fixes five of the failures. Details:
+  [STATUS.md](STATUS.md#tests).
+- The desktop app starts and quits cleanly with its own `FILEE_DATA_DIR`, next to an installed Filee.
